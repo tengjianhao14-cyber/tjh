@@ -1,0 +1,155 @@
+2025-07-29 07:32:02,470 - RAG-Service - INFO - Worker 2844743 初始化开始...
+2025-07-29 07:32:02,472 - RAG-Service - INFO - 检测到初始化标记，加载现有知识库
+2025-07-29 07:32:02,472 - RAG-Service - INFO - 加载重排序模型...
+2025-07-29 07:32:02,473 - RAG-Service - INFO - GPU可用性: False, 使用FP16: False
+2025-07-29 07:32:02,473 - RAG-Service - INFO - 使用模型快照: 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:32:02,473 - RAG-Service - INFO - 重排序模型缓存路径: /home/quchi/.cache/huggingface/hub/models--BAAI--bge-reranker-v2-m3/snapshots/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:32:02,551 - RAG-Service - INFO - Worker 2844746 初始化开始...
+2025-07-29 07:32:02,553 - RAG-Service - INFO - 检测到初始化标记，加载现有知识库
+2025-07-29 07:32:02,553 - RAG-Service - INFO - 加载重排序模型...
+2025-07-29 07:32:02,553 - RAG-Service - INFO - GPU可用性: False, 使用FP16: False
+2025-07-29 07:32:02,553 - RAG-Service - INFO - 使用模型快照: 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:32:02,554 - RAG-Service - INFO - 重排序模型缓存路径: /home/quchi/.cache/huggingface/hub/models--BAAI--bge-reranker-v2-m3/snapshots/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:32:03,666 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:32:03,666 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:32:03,666 - RAG-Service - INFO - 加载现有向量数据库
+2025-07-29 07:32:03,666 - RAG-Service - INFO - 加载嵌入模型...
+2025-07-29 07:32:03,666 - RAG-Service - INFO - 当前使用device: cpu
+2025-07-29 07:32:03,818 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:32:03,818 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:32:03,818 - RAG-Service - INFO - 加载现有向量数据库
+2025-07-29 07:32:03,818 - RAG-Service - INFO - 加载嵌入模型...
+2025-07-29 07:32:03,818 - RAG-Service - INFO - 当前使用device: cpu
+2025-07-29 07:32:07,412 - RAG-Service - INFO - 嵌入模型缓存路径: /home/quchi/.cache/huggingface/hub
+2025-07-29 07:32:07,605 - RAG-Service - INFO - 系统初始化完成
+2025-07-29 07:32:07,606 - RAG-Service - INFO - Worker 2844743 初始化成功
+2025-07-29 07:32:07,762 - RAG-Service - INFO - 嵌入模型缓存路径: /home/quchi/.cache/huggingface/hub
+2025-07-29 07:32:08,017 - RAG-Service - INFO - 系统初始化完成
+2025-07-29 07:32:08,018 - RAG-Service - INFO - Worker 2844746 初始化成功
+2025-07-29 07:32:27,988 - RAG-Service - ERROR - 检索器未正确初始化
+2025-07-29 07:32:28,244 - RAG-Service - ERROR - 检索器未正确初始化
+2025-07-29 07:32:28,502 - RAG-Service - ERROR - 检索器未正确初始化
+2025-07-29 07:32:28,754 - RAG-Service - ERROR - 检索器未正确初始化
+2025-07-29 07:34:39,405 - RAG-Service - INFO - Worker 2844743 退出
+2025-07-29 07:34:39,405 - RAG-Service - INFO - Worker 2844746 退出
+2025-07-29 07:34:41,911 - RAG-Service - INFO - 主进程退出，清理资源...
+2025-07-29 07:34:49,216 - RAG-Service - INFO - Worker 2849342 初始化开始...
+2025-07-29 07:34:49,217 - RAG-Service - INFO - 检测到初始化标记，加载现有知识库
+2025-07-29 07:34:49,218 - RAG-Service - INFO - 加载重排序模型...
+2025-07-29 07:34:49,218 - RAG-Service - INFO - GPU可用性: False, 使用FP16: False
+2025-07-29 07:34:49,218 - RAG-Service - INFO - 使用模型快照: 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:34:49,219 - RAG-Service - INFO - 重排序模型缓存路径: /home/quchi/.cache/huggingface/hub/models--BAAI--bge-reranker-v2-m3/snapshots/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:34:49,278 - RAG-Service - INFO - Worker 2849345 初始化开始...
+2025-07-29 07:34:49,279 - RAG-Service - INFO - 检测到初始化标记，加载现有知识库
+2025-07-29 07:34:49,280 - RAG-Service - INFO - 加载重排序模型...
+2025-07-29 07:34:49,280 - RAG-Service - INFO - GPU可用性: False, 使用FP16: False
+2025-07-29 07:34:49,280 - RAG-Service - INFO - 使用模型快照: 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:34:49,280 - RAG-Service - INFO - 重排序模型缓存路径: /home/quchi/.cache/huggingface/hub/models--BAAI--bge-reranker-v2-m3/snapshots/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:34:50,364 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:34:50,364 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:34:50,364 - RAG-Service - INFO - 加载现有向量数据库
+2025-07-29 07:34:50,365 - RAG-Service - INFO - 加载嵌入模型...
+2025-07-29 07:34:50,365 - RAG-Service - INFO - 当前使用device: cpu
+2025-07-29 07:34:50,575 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:34:50,575 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:34:50,575 - RAG-Service - INFO - 加载现有向量数据库
+2025-07-29 07:34:50,575 - RAG-Service - INFO - 加载嵌入模型...
+2025-07-29 07:34:50,575 - RAG-Service - INFO - 当前使用device: cpu
+2025-07-29 07:34:54,118 - RAG-Service - INFO - 嵌入模型缓存路径: /home/quchi/.cache/huggingface/hub
+2025-07-29 07:34:54,313 - RAG-Service - INFO - 系统初始化完成
+2025-07-29 07:34:54,313 - RAG-Service - INFO - Worker 2849342 初始化成功
+2025-07-29 07:34:54,509 - RAG-Service - INFO - 嵌入模型缓存路径: /home/quchi/.cache/huggingface/hub
+2025-07-29 07:34:54,899 - RAG-Service - INFO - 系统初始化完成
+2025-07-29 07:34:54,899 - RAG-Service - INFO - Worker 2849345 初始化成功
+2025-07-29 07:35:17,582 - RAG-Service - INFO - 处理查询: '111111111'
+2025-07-29 07:35:17,792 - RAG-Service - INFO - 检索到 4 个文档
+2025-07-29 07:35:17,793 - RAG-Service - ERROR - 查询处理出错: 'NoneType' object has no attribute 'compute_score'
+2025-07-29 07:35:18,043 - RAG-Service - INFO - 处理查询: '111111111'
+2025-07-29 07:35:18,223 - RAG-Service - INFO - 检索到 4 个文档
+2025-07-29 07:35:18,223 - RAG-Service - ERROR - 查询处理出错: 'NoneType' object has no attribute 'compute_score'
+2025-07-29 07:35:18,445 - RAG-Service - INFO - 处理查询: '111111111'
+2025-07-29 07:35:18,555 - RAG-Service - INFO - 检索到 4 个文档
+2025-07-29 07:35:18,555 - RAG-Service - ERROR - 查询处理出错: 'NoneType' object has no attribute 'compute_score'
+2025-07-29 07:35:18,770 - RAG-Service - INFO - 处理查询: '111111111'
+2025-07-29 07:35:18,878 - RAG-Service - INFO - 检索到 4 个文档
+2025-07-29 07:35:18,878 - RAG-Service - ERROR - 查询处理出错: 'NoneType' object has no attribute 'compute_score'
+2025-07-29 07:38:36,149 - RAG-Service - INFO - Worker 2849345 退出
+2025-07-29 07:38:36,149 - RAG-Service - INFO - Worker 2849342 退出
+2025-07-29 07:38:38,253 - RAG-Service - INFO - 主进程退出，清理资源...
+2025-07-29 07:38:47,914 - RAG-Service - INFO - Worker 2872575 初始化开始...
+2025-07-29 07:38:47,916 - RAG-Service - INFO - 检测到初始化标记，加载现有知识库
+2025-07-29 07:38:47,916 - RAG-Service - INFO - 加载重排序模型...
+2025-07-29 07:38:47,916 - RAG-Service - INFO - GPU可用性: False, 使用FP16: False
+2025-07-29 07:38:47,916 - RAG-Service - INFO - 使用模型快照: 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:38:47,917 - RAG-Service - INFO - 重排序模型缓存路径: /home/quchi/.cache/huggingface/hub/models--BAAI--bge-reranker-v2-m3/snapshots/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:38:47,998 - RAG-Service - INFO - Worker 2872588 初始化开始...
+2025-07-29 07:38:48,000 - RAG-Service - INFO - 检测到初始化标记，加载现有知识库
+2025-07-29 07:38:48,000 - RAG-Service - INFO - 加载重排序模型...
+2025-07-29 07:38:48,000 - RAG-Service - INFO - GPU可用性: False, 使用FP16: False
+2025-07-29 07:38:48,001 - RAG-Service - INFO - 使用模型快照: 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:38:48,001 - RAG-Service - INFO - 重排序模型缓存路径: /home/quchi/.cache/huggingface/hub/models--BAAI--bge-reranker-v2-m3/snapshots/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:38:49,164 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:38:49,165 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:38:49,165 - RAG-Service - INFO - 加载现有向量数据库
+2025-07-29 07:38:49,165 - RAG-Service - INFO - 加载嵌入模型...
+2025-07-29 07:38:49,165 - RAG-Service - INFO - 当前使用device: cpu
+2025-07-29 07:38:49,189 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:38:49,189 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:38:49,189 - RAG-Service - INFO - 加载现有向量数据库
+2025-07-29 07:38:49,189 - RAG-Service - INFO - 加载嵌入模型...
+2025-07-29 07:38:49,189 - RAG-Service - INFO - 当前使用device: cpu
+2025-07-29 07:38:53,077 - RAG-Service - INFO - 嵌入模型缓存路径: /home/quchi/.cache/huggingface/hub
+2025-07-29 07:38:53,192 - RAG-Service - INFO - 嵌入模型缓存路径: /home/quchi/.cache/huggingface/hub
+2025-07-29 07:38:53,259 - RAG-Service - INFO - 系统初始化完成
+2025-07-29 07:38:53,259 - RAG-Service - INFO - Worker 2872588 初始化成功
+2025-07-29 07:38:53,412 - RAG-Service - INFO - 系统初始化完成
+2025-07-29 07:38:53,413 - RAG-Service - INFO - Worker 2872575 初始化成功
+2025-07-29 07:40:18,562 - RAG-Service - INFO - 处理查询: '111111111'
+2025-07-29 07:40:18,765 - RAG-Service - INFO - 检索到 4 个文档
+2025-07-29 07:40:18,765 - RAG-Service - ERROR - 查询处理出错: 'NoneType' object has no attribute 'compute_score'
+2025-07-29 07:40:18,985 - RAG-Service - INFO - 处理查询: '111111111'
+2025-07-29 07:40:19,183 - RAG-Service - INFO - 检索到 4 个文档
+2025-07-29 07:40:19,183 - RAG-Service - ERROR - 查询处理出错: 'NoneType' object has no attribute 'compute_score'
+2025-07-29 07:40:19,408 - RAG-Service - INFO - 处理查询: '111111111'
+2025-07-29 07:40:19,514 - RAG-Service - INFO - 检索到 4 个文档
+2025-07-29 07:40:19,514 - RAG-Service - ERROR - 查询处理出错: 'NoneType' object has no attribute 'compute_score'
+2025-07-29 07:40:19,726 - RAG-Service - INFO - 处理查询: '111111111'
+2025-07-29 07:40:19,831 - RAG-Service - INFO - 检索到 4 个文档
+2025-07-29 07:40:19,831 - RAG-Service - ERROR - 查询处理出错: 'NoneType' object has no attribute 'compute_score'
+2025-07-29 07:42:01,718 - RAG-Service - INFO - Worker 2872588 退出
+2025-07-29 07:42:01,718 - RAG-Service - INFO - Worker 2872575 退出
+2025-07-29 07:42:04,423 - RAG-Service - INFO - 主进程退出，清理资源...
+2025-07-29 07:43:52,474 - RAG-Service - INFO - Worker 2880791 初始化开始...
+2025-07-29 07:43:52,476 - RAG-Service - INFO - 检测到初始化标记，加载现有知识库
+2025-07-29 07:43:52,477 - RAG-Service - INFO - 加载重排序模型...
+2025-07-29 07:43:52,477 - RAG-Service - INFO - GPU可用性: False, 使用FP16: False
+2025-07-29 07:43:52,477 - RAG-Service - INFO - 使用模型快照: 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:43:52,477 - RAG-Service - INFO - 重排序模型缓存路径: /home/quchi/.cache/huggingface/hub/models--BAAI--bge-reranker-v2-m3/snapshots/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:43:52,518 - RAG-Service - INFO - Worker 2880793 初始化开始...
+2025-07-29 07:43:52,520 - RAG-Service - INFO - 检测到初始化标记，加载现有知识库
+2025-07-29 07:43:52,520 - RAG-Service - INFO - 加载重排序模型...
+2025-07-29 07:43:52,520 - RAG-Service - INFO - GPU可用性: False, 使用FP16: False
+2025-07-29 07:43:52,520 - RAG-Service - INFO - 使用模型快照: 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:43:52,521 - RAG-Service - INFO - 重排序模型缓存路径: /home/quchi/.cache/huggingface/hub/models--BAAI--bge-reranker-v2-m3/snapshots/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+2025-07-29 07:43:53,659 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:43:53,659 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:43:53,660 - RAG-Service - INFO - 加载现有向量数据库
+2025-07-29 07:43:53,660 - RAG-Service - INFO - 加载嵌入模型...
+2025-07-29 07:43:53,660 - RAG-Service - INFO - 当前使用device: cpu
+2025-07-29 07:43:53,663 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:43:53,663 - RAG-Service - INFO - 重排序模型加载成功 (FP16: False)
+2025-07-29 07:43:53,663 - RAG-Service - INFO - 加载现有向量数据库
+2025-07-29 07:43:53,663 - RAG-Service - INFO - 加载嵌入模型...
+2025-07-29 07:43:53,663 - RAG-Service - INFO - 当前使用device: cpu
+2025-07-29 07:43:57,412 - RAG-Service - INFO - 嵌入模型缓存路径: /home/quchi/.cache/huggingface/hub
+2025-07-29 07:43:57,546 - RAG-Service - INFO - 嵌入模型缓存路径: /home/quchi/.cache/huggingface/hub
+2025-07-29 07:43:57,600 - RAG-Service - INFO - 系统初始化完成
+2025-07-29 07:43:57,601 - RAG-Service - INFO - Worker 2880793 初始化成功
+2025-07-29 07:43:57,753 - RAG-Service - INFO - 系统初始化完成
+2025-07-29 07:43:57,753 - RAG-Service - INFO - Worker 2880791 初始化成功
+2025-07-29 07:44:46,234 - RAG-Service - INFO - 处理查询: '111111111'
+2025-07-29 07:44:46,451 - RAG-Service - INFO - 检索到 4 个文档
+2025-07-29 07:44:56,206 - RAG-Service - INFO - 查询处理完成，耗时: 9.97秒
+2025-07-29 08:06:41,440 - RAG-Service - INFO - Worker 2880793 退出
+2025-07-29 08:06:41,440 - RAG-Service - INFO - Worker 2880791 退出
+2025-07-29 08:06:44,446 - RAG-Service - INFO - 主进程退出，清理资源...

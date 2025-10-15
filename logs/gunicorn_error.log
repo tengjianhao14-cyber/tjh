@@ -1,0 +1,36 @@
+[2025-07-29 07:32:02 +0000] [2844484] [INFO] Starting gunicorn 23.0.0
+[2025-07-29 07:32:02 +0000] [2844484] [INFO] Listening at: http://0.0.0.0:5000 (2844484)
+[2025-07-29 07:32:02 +0000] [2844484] [INFO] Using worker: sync
+[2025-07-29 07:32:02 +0000] [2844743] [INFO] Booting worker with pid: 2844743
+[2025-07-29 07:32:02 +0000] [2844746] [INFO] Booting worker with pid: 2844746
+[2025-07-29 07:34:39 +0000] [2844743] [INFO] Worker exiting (pid: 2844743)
+[2025-07-29 07:34:39 +0000] [2844746] [INFO] Worker exiting (pid: 2844746)
+[2025-07-29 07:34:39 +0000] [2844484] [INFO] Handling signal: term
+[2025-07-29 07:34:41 +0000] [2844484] [INFO] Shutting down: Master
+[2025-07-29 07:34:49 +0000] [2849072] [INFO] Starting gunicorn 23.0.0
+[2025-07-29 07:34:49 +0000] [2849072] [INFO] Listening at: http://0.0.0.0:5000 (2849072)
+[2025-07-29 07:34:49 +0000] [2849072] [INFO] Using worker: sync
+[2025-07-29 07:34:49 +0000] [2849342] [INFO] Booting worker with pid: 2849342
+[2025-07-29 07:34:49 +0000] [2849345] [INFO] Booting worker with pid: 2849345
+[2025-07-29 07:38:36 +0000] [2849345] [INFO] Worker exiting (pid: 2849345)
+[2025-07-29 07:38:36 +0000] [2849342] [INFO] Worker exiting (pid: 2849342)
+[2025-07-29 07:38:36 +0000] [2849072] [INFO] Handling signal: term
+[2025-07-29 07:38:38 +0000] [2849072] [INFO] Shutting down: Master
+[2025-07-29 07:38:47 +0000] [2872314] [INFO] Starting gunicorn 23.0.0
+[2025-07-29 07:38:47 +0000] [2872314] [INFO] Listening at: http://0.0.0.0:5000 (2872314)
+[2025-07-29 07:38:47 +0000] [2872314] [INFO] Using worker: sync
+[2025-07-29 07:38:47 +0000] [2872575] [INFO] Booting worker with pid: 2872575
+[2025-07-29 07:38:47 +0000] [2872588] [INFO] Booting worker with pid: 2872588
+[2025-07-29 07:42:01 +0000] [2872588] [INFO] Worker exiting (pid: 2872588)
+[2025-07-29 07:42:01 +0000] [2872575] [INFO] Worker exiting (pid: 2872575)
+[2025-07-29 07:42:01 +0000] [2872314] [INFO] Handling signal: term
+[2025-07-29 07:42:04 +0000] [2872314] [INFO] Shutting down: Master
+[2025-07-29 07:43:52 +0000] [2880536] [INFO] Starting gunicorn 23.0.0
+[2025-07-29 07:43:52 +0000] [2880536] [INFO] Listening at: http://0.0.0.0:5000 (2880536)
+[2025-07-29 07:43:52 +0000] [2880536] [INFO] Using worker: sync
+[2025-07-29 07:43:52 +0000] [2880791] [INFO] Booting worker with pid: 2880791
+[2025-07-29 07:43:52 +0000] [2880793] [INFO] Booting worker with pid: 2880793
+[2025-07-29 08:06:41 +0000] [2880793] [INFO] Worker exiting (pid: 2880793)
+[2025-07-29 08:06:41 +0000] [2880791] [INFO] Worker exiting (pid: 2880791)
+[2025-07-29 08:06:41 +0000] [2880536] [INFO] Handling signal: term
+[2025-07-29 08:06:44 +0000] [2880536] [INFO] Shutting down: Master
